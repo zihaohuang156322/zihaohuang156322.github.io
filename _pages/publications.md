@@ -30,6 +30,7 @@ nav_key: publications
     <li>
       <p class="paper-citation"><strong>An AFLT type generalization of the q-Baker-Forrester ex-conjecture.</strong> 2026. with Wenlong Jiang, Yue Zhou.</p>
       <p class="paper-links"><a href="https://arxiv.org/abs/2609.05836">[arXiv:2609.05836]</a> <a href="{{ '/files/2026CSIAM.pdf' | relative_url }}">[slide]</a></p>
+      <p class="paper-name-note">（初稿首次完成于2025.12）</p>
     </li>
     <li>
       <p class="paper-citation"><strong>A generalization of Kadell's orthogonality ex-conjecture.</strong> 2026. with Wenlong Jiang, Yue Zhou.</p>
