@@ -16,11 +16,11 @@ nav_key: publications
 <h1 class="page-heading publications-heading">Publications</h1>
 
 <div class="publication-list">
-  <h2 class="paper-group">Published and Accepted Articles</h2>
+  <h2 class="paper-group">Published Articles</h2>
   <ul class="paper-list">
     <li>
       <p class="paper-citation"><strong>A generalization of Kadell's orthogonality ex-conjecture.</strong> 2026. with Wenlong Jiang, Yue Zhou.</p>
-      <p class="paper-links"><em>SIGMA</em>, accepted. <a href="https://arxiv.org/abs/2603.08041">[arXiv:2603.08041]</a></p>
+      <p class="paper-links"><em>SIGMA</em>, 22 (2026), 121, 16 pages. <a href="https://doi.org/10.3842/SIGMA.2026.121">[Journal version]</a> <a href="https://arxiv.org/abs/2603.08041">[arXiv:2603.08041]</a></p>
     </li>
     <li>
       <p class="paper-citation"><strong>A generalization of the type C Macdonald constant term identity.</strong> 2026. with Wenlong Jiang, Yao Yu, Yue Zhou.</p>
