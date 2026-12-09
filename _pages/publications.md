@@ -27,7 +27,6 @@ nav_key: publications
       <p class="paper-authors">Zihao Huang, Wenlong Jiang, Yao Yu and Yue Zhou</p>
       <p class="paper-title"><a href="https://doi.org/10.1090/proc/17570">A generalization of the type C Macdonald constant term identity</a></p>
       <p class="paper-links">Proceedings of the American Mathematical Society <strong>154</strong> (2026), no. 4, 1453–1466.</p>
-      <p class="paper-name-note">(Published under the name “Zihao Huang.”)</p>
     </li>
   </ul>
 
