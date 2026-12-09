@@ -19,14 +19,12 @@ nav_key: publications
   <h2 class="paper-group">Published Articles</h2>
   <ul class="paper-list">
     <li>
-      <p class="paper-authors">with Wenlong Jiang and Yue Zhou</p>
-      <p class="paper-title"><a href="https://doi.org/10.3842/SIGMA.2026.121">A generalization of Kadell's orthogonality ex-conjecture</a></p>
-      <p class="paper-links">Symmetry, Integrability and Geometry: Methods and Applications (SIGMA) <strong>22</strong> (2026), 121, 16 pages. <a href="https://arxiv.org/abs/2603.08041">[arXiv:2603.08041]</a></p>
+      <p class="paper-citation"><strong>A generalization of Kadell's orthogonality ex-conjecture.</strong> 2026. with Wenlong Jiang, Yue Zhou.</p>
+      <p class="paper-links"><em>SIGMA</em>, 22 (2026), 121, 16 pages. <a href="https://doi.org/10.3842/SIGMA.2026.121">[Journal version]</a> <a href="https://arxiv.org/abs/2603.08041">[arXiv:2603.08041]</a></p>
     </li>
     <li>
-      <p class="paper-authors">with Wenlong Jiang, Yao Yu and Yue Zhou</p>
-      <p class="paper-title"><a href="https://doi.org/10.1090/proc/17570">A generalization of the type C Macdonald constant term identity</a></p>
-      <p class="paper-links">Proceedings of the American Mathematical Society <strong>154</strong> (2026), no. 4, 1453–1466.</p>
+      <p class="paper-citation"><strong>A generalization of the type C Macdonald constant term identity.</strong> 2026. with Wenlong Jiang, Yao Yu, Yue Zhou.</p>
+      <p class="paper-links"><em>Proceedings of the American Mathematical Society</em>, 154, no. 4, 1453-1466. <a href="https://doi.org/10.1090/proc/17570">[Journal version]</a></p>
       <p class="paper-name-note">(Published under the name “Zihao Huang.”)</p>
     </li>
   </ul>
@@ -34,9 +32,8 @@ nav_key: publications
   <h2 class="paper-group">Preprints</h2>
   <ul class="paper-list">
     <li>
-      <p class="paper-authors">with Wenlong Jiang and Yue Zhou</p>
-      <p class="paper-title"><a href="https://arxiv.org/abs/2609.05836">An AFLT-type generalization of the q-Baker–Forrester ex-conjecture</a></p>
-      <p class="paper-links">Preprint (2026). <a href="https://arxiv.org/abs/2609.05836">[arXiv:2609.05836]</a> <a href="{{ '/files/2026CSIAM.pdf' | relative_url }}">[slide]</a></p>
+      <p class="paper-citation"><strong>An AFLT type generalization of the q-Baker-Forrester ex-conjecture.</strong> 2026. with Wenlong Jiang, Yue Zhou.</p>
+      <p class="paper-links"><a href="https://arxiv.org/abs/2609.05836">[arXiv:2609.05836]</a> <a href="{{ '/files/2026CSIAM.pdf' | relative_url }}">[slide]</a></p>
       <p class="paper-name-note">(First draft completed in December 2025.)</p>
     </li>
   </ul>
