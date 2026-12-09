@@ -214,18 +214,19 @@ h3 {
   padding-left: 0.15rem;
 }
 
-.paper-citation,
+.paper-authors,
+.paper-title,
 .paper-links,
 .paper-name-note {
   margin: 0;
 }
 
-.paper-citation strong {
-  font-weight: 700;
+.paper-title {
+  font-style: italic;
 }
 
-.paper-links {
-  padding-top: 5px;
+.paper-title a {
+  text-decoration: underline;
 }
 
 .paper-name-note {
