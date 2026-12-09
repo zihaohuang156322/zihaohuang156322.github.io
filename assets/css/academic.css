@@ -180,7 +180,7 @@ h3 {
 .research-summary {
   max-width: 1120px;
   margin: 0 0 2.5rem;
-  font-size: 1.12rem;
+  font-size: inherit;
 }
 
 .publications-heading {
