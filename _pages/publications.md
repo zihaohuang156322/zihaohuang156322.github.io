@@ -16,8 +16,12 @@ nav_key: publications
 <h1 class="page-heading publications-heading">Publications</h1>
 
 <div class="publication-list">
-  <h2 class="paper-group">Published Articles</h2>
+  <h2 class="paper-group">Published and Accepted Articles</h2>
   <ul class="paper-list">
+    <li>
+      <p class="paper-citation"><strong>A generalization of Kadell's orthogonality ex-conjecture.</strong> 2026. with Wenlong Jiang, Yue Zhou.</p>
+      <p class="paper-links"><em>SIGMA</em>, accepted. <a href="https://arxiv.org/abs/2603.08041">[arXiv:2603.08041]</a></p>
+    </li>
     <li>
       <p class="paper-citation"><strong>A generalization of the type C Macdonald constant term identity.</strong> 2026. with Wenlong Jiang, Yao Yu, Yue Zhou.</p>
       <p class="paper-links"><em>Proceedings of the American Mathematical Society</em>, 154, no. 4, 1453-1466. <a href="https://doi.org/10.1090/proc/17570">[Journal version]</a></p>
@@ -31,10 +35,6 @@ nav_key: publications
       <p class="paper-citation"><strong>An AFLT type generalization of the q-Baker-Forrester ex-conjecture.</strong> 2026. with Wenlong Jiang, Yue Zhou.</p>
       <p class="paper-links"><a href="https://arxiv.org/abs/2609.05836">[arXiv:2609.05836]</a> <a href="{{ '/files/2026CSIAM.pdf' | relative_url }}">[slide]</a></p>
       <p class="paper-name-note">(First draft completed in December 2025.)</p>
-    </li>
-    <li>
-      <p class="paper-citation"><strong>A generalization of Kadell's orthogonality ex-conjecture.</strong> 2026. with Wenlong Jiang, Yue Zhou.</p>
-      <p class="paper-links"><a href="https://arxiv.org/abs/2603.08041">[arXiv:2603.08041]</a></p>
     </li>
   </ul>
 </div>
