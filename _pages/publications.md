@@ -36,8 +36,7 @@ nav_key: publications
     <li>
       <p class="paper-authors">Ricardo Zihao Huang, Wenlong Jiang and Yue Zhou</p>
       <p class="paper-title"><a href="https://arxiv.org/abs/2609.05836">An AFLT-type generalization of the q-Baker–Forrester ex-conjecture</a></p>
-      <p class="paper-links">Preprint (2026). <a href="https://arxiv.org/abs/2609.05836">[arXiv:2609.05836]</a> <a href="{{ '/files/2026CSIAM.pdf' | relative_url }}">[slide]</a></p>
-      <p class="paper-name-note">(First draft completed in December 2025.)</p>
+      <p class="paper-links">Preprint (2026). (First draft completed in December 2025.) <a href="https://arxiv.org/abs/2609.05836">[arXiv:2609.05836]</a> <a href="{{ '/files/2026CSIAM.pdf' | relative_url }}">[slide]</a></p>
     </li>
   </ul>
 </div>
